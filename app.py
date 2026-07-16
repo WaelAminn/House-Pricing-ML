@@ -113,6 +113,7 @@ st.markdown("<p style='text-align: center; color: #8b949e; font-size: 1.2rem; ma
 if model_loaded:
     # Sidebar - House Features Inputs
     st.sidebar.markdown("<div class='sidebar-header'>Property Parameters</div>", unsafe_allow_html=True)
+    st.sidebar.image("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGp2bndlc3Z4NGE3bHRqc2J5b2ZxNGh2bTF5ZW9uaTRwNnB5dTV1MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sdT5XG0EAqUuGi0UJZ/giphy.gif")
     
     # Numerical features
     st.sidebar.subheader("📐 Size & Layout")
