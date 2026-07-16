@@ -70,6 +70,27 @@ st.markdown("""
             color: #00d4ff;
             margin-bottom: 20px;
         }
+        
+        /* Clean Table Styling inside Premium Cards */
+        .premium-card table {
+            width: 100% !important;
+            border-collapse: collapse !important;
+            border: none !important;
+            margin: 0 !important;
+        }
+        .premium-card tr {
+            border: none !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+            background-color: transparent !important;
+        }
+        .premium-card tr:last-child {
+            border-bottom: none !important;
+        }
+        .premium-card td {
+            border: none !important;
+            padding: 10px 0 !important;
+            background-color: transparent !important;
+        }
     </style>
 """, unsafe_allow_html=True)
 
